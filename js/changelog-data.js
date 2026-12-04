@@ -5,6 +5,19 @@
  */
 window.BITACORA_CHANGELOG = [
   {
+    at: "2026-12-04T11:22:00-03:00",
+    module: "Calendarios",
+    moduleHref: "propuestas/calendarios.html",
+    title: "Cada ventana se limpia desde su propio chip",
+    status: "done",
+    details: [
+      "En Entrega, Control, Rectificación e Informe Final aparece una X cuando esa ventana ya tiene fechas",
+      "Al tocarla se borran solo esos días; las demás ventanas del mes quedan igual",
+      "Sigue disponible Limpiar en el panel del día y Limpiar calendario para borrar todas",
+    ],
+  },
+
+  {
     at: "2026-11-10T07:50:00-03:00",
     module: "Informes",
     moduleHref: "propuestas/informes.html",
