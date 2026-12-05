@@ -5,6 +5,19 @@
  */
 window.BITACORA_CHANGELOG = [
   {
+    at: "2026-12-05T06:00:00-03:00",
+    module: "Calendarios",
+    moduleHref: "propuestas/calendarios.html",
+    title: "El contratista ve al toque si lo habilitaron o cambiaron las fechas",
+    status: "done",
+    details: [
+      "Si el auditor habilita, revoca o extiende la entrega, el portal se actualiza solo en unos segundos",
+      "También refresca el encabezado del ciclo sin tener que salir y volver a entrar",
+      "En Anexo A, cuando la carga no está habilitada, se muestra el aviso junto a la declaración ya cargada",
+    ],
+  },
+
+  {
     at: "2026-12-04T11:22:00-03:00",
     module: "Calendarios",
     moduleHref: "propuestas/calendarios.html",
